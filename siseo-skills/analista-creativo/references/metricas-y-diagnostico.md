@@ -4,6 +4,7 @@
 | Métrica | Fórmula | Qué mide |
 |---|---|---|
 | Hook rate | reproducciones de 3 s ÷ impresiones × 100 | ¿La apertura para el scroll? |
+| Gancho 2 s (por anuncio, con el conector) | reproducciones continuas de 2 s ÷ impresiones × 100 | Sustituto cuando no hay 3 s por anuncio; no se compara con benchmarks de 3 s |
 | Hold rate | ThruPlays ÷ reproducciones de 3 s × 100 | ¿Siguen viendo después del gancho? |
 | Retención por tramos | reproducciones al 25/50/75/100 % ÷ reproducciones de 3 s | ¿En qué momento se van? |
 | CTR de enlace | clics en el enlace ÷ impresiones × 100 | ¿La oferta y el CTA mueven a actuar? |
